@@ -1,0 +1,6 @@
+C:\Users\User\Desktop\taller\tilintlin\tilintlin\bin\Debug\tilintlin.exe.config
+C:\Users\User\Desktop\taller\tilintlin\tilintlin\bin\Debug\tilintlin.exe
+C:\Users\User\Desktop\taller\tilintlin\tilintlin\bin\Debug\tilintlin.pdb
+C:\Users\User\Desktop\taller\tilintlin\tilintlin\obj\Debug\tilintlin.csprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\taller\tilintlin\tilintlin\obj\Debug\tilintlin.exe
+C:\Users\User\Desktop\taller\tilintlin\tilintlin\obj\Debug\tilintlin.pdb
